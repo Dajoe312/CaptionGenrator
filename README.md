@@ -1,4 +1,4 @@
-# Image Caption Generator (CNN-LSTM)
+#ArabicImage Caption Generator (CNN-LSTM)
 
 This repository contains an end-to-end multimodal deep learning project for generating descriptive Arabic captions for images. The model bridges Computer Vision and Natural Language Processing by utilizing a Convolutional Neural Network (CNN) combined with a Long Short-Term Memory (LSTM) network, trained on the Arabic version of the Flickr8k dataset.
 
